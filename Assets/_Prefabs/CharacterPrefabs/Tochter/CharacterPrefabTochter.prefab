@@ -157,16 +157,16 @@ MonoBehaviour:
   clothesImage: {fileID: 3658774889944424753}
   handImage: {fileID: 4738318122351490756}
   skinSprites:
-  - {fileID: 21300000, guid: 8c7ba12561509094e994e87bdc0db61e, type: 3}
-  - {fileID: 21300000, guid: 23705b0d83ea24847ad9441c206187ff, type: 3}
-  - {fileID: 21300000, guid: 7fb9486fcb5fb004b880ae3d333a6597, type: 3}
-  - {fileID: 21300000, guid: 7fb9486fcb5fb004b880ae3d333a6597, type: 3}
-  - {fileID: 21300000, guid: 8fe0fa2011c42eb4cbd2ed83f51ccf2d, type: 3}
+  - {fileID: 21300000, guid: 85013a9c8efbf48479cede76d0f665eb, type: 3}
+  - {fileID: 21300000, guid: d1d3563ca525c9b44a2f353534d2122b, type: 3}
+  - {fileID: 21300000, guid: 18c5a9e65fc674b4c9d8d548c9207068, type: 3}
+  - {fileID: 21300000, guid: 57a3e7058dd84044eb217f3efc36ef30, type: 3}
   glassesSprites: []
   hairSprites:
-  - {fileID: 21300000, guid: db9a3825abd70bd4f8bbc715bb4620b9, type: 3}
+  - {fileID: 21300000, guid: be00ce9081ee03f449283f49f567eb3a, type: 3}
   clothesSprites:
   - {fileID: 21300000, guid: 2941ac7da5c9a3b45bafb21b795ff9d2, type: 3}
+  - {fileID: 21300000, guid: f17b457a095628346aa4bf0b267c0225, type: 3}
   handSprites:
     HandColorA: []
     HandColorB: []
@@ -510,8 +510,8 @@ RectTransform:
   - {fileID: 3306106834279968470}
   - {fileID: 2303264998522433969}
   - {fileID: 5784846802309061941}
-  - {fileID: 2477610990757960517}
   - {fileID: 3242057405063332371}
+  - {fileID: 2477610990757960517}
   - {fileID: 7379418876410949766}
   m_Father: {fileID: 1465545687914413254}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -586,7 +586,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c7fc0a693283d614ea80cfad8c1c20e8, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 85013a9c8efbf48479cede76d0f665eb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -856,7 +856,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: db9a3825abd70bd4f8bbc715bb4620b9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: be00ce9081ee03f449283f49f567eb3a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
