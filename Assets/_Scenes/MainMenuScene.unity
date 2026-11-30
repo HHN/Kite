@@ -535,7 +535,7 @@ MonoBehaviour:
   versionInfo: {fileID: 706995368}
   startButtonPanel: {fileID: 1490976018}
   startButton: {fileID: 1517160882}
-  logoButton: {fileID: 222291711}
+  logoButton: {fileID: 1517160882}
   background: {fileID: 1626144754}
 --- !u!4 &110977352
 Transform:
