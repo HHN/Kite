@@ -285,14 +285,14 @@ MonoBehaviour:
   clothesImage: {fileID: 2735791881534372737}
   handImage: {fileID: 8803450695257444492}
   skinSprites:
-  - {fileID: 21300000, guid: 8c7ba12561509094e994e87bdc0db61e, type: 3}
-  - {fileID: 21300000, guid: 23705b0d83ea24847ad9441c206187ff, type: 3}
-  - {fileID: 21300000, guid: 7fb9486fcb5fb004b880ae3d333a6597, type: 3}
-  - {fileID: 21300000, guid: 8fe0fa2011c42eb4cbd2ed83f51ccf2d, type: 3}
-  - {fileID: 21300000, guid: 9cb9fd1091a53764e98214ab5695497d, type: 3}
-  - {fileID: 21300000, guid: f0e4ab31c5cb6de47b99fce4ccfac5a8, type: 3}
-  - {fileID: 21300000, guid: 06e5bb096beedd64fb62437d8f2a9357, type: 3}
-  - {fileID: 21300000, guid: 103d6553852fc5042b29c3832ee45bae, type: 3}
+  - {fileID: 21300000, guid: 85013a9c8efbf48479cede76d0f665eb, type: 3}
+  - {fileID: 21300000, guid: d1d3563ca525c9b44a2f353534d2122b, type: 3}
+  - {fileID: 21300000, guid: 18c5a9e65fc674b4c9d8d548c9207068, type: 3}
+  - {fileID: 21300000, guid: 57a3e7058dd84044eb217f3efc36ef30, type: 3}
+  - {fileID: 21300000, guid: a600a616f7edb5d479115fd03de7d06e, type: 3}
+  - {fileID: 21300000, guid: d8c2ed3125040b448a309fcf35900b6f, type: 3}
+  - {fileID: 21300000, guid: 4ab39ee5c2541084c9d9951cc7430749, type: 3}
+  - {fileID: 21300000, guid: 7d9a164af0f26244baf53ff608982556, type: 3}
   glassesSprites: []
   hairSprites:
   - {fileID: 21300000, guid: e1ec65b9e3d85204fb85b92a53cd6c97, type: 3}
@@ -344,6 +344,7 @@ Animator:
   m_WriteDefaultValuesOnDisable: 0
 --- !u!212 &4253796331781111194
 SpriteRenderer:
+  serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -389,6 +390,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -398,7 +400,6 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!1 &2070218041177338841
 GameObject:
@@ -688,7 +689,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8c7ba12561509094e994e87bdc0db61e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 85013a9c8efbf48479cede76d0f665eb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
