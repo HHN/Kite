@@ -1,11 +1,12 @@
-# Kite
+# Gesprächstraining für Führungskräfte
 
 
 ## About the Project
 
-KITE is an AI-supported, gamified application that enables female founders to explore and respond to discriminatory interaction patterns in entrepreneurial contexts. The project is developed as part of the project KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
+This is an AI-supported, gamified application that enables leaders to train conversation skills in diverse contexts. 
+The project is developed based on the project KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
 
-This repository contains the Unity project, a collection of visual novels. Each novel deals with its own theme, such as the relationship with parents, dealing with the press, or applying for a loan.
+This repository contains the Unity project, a collection of visual novels. Each novel deals with another conversation partner. Until now, there are two conversations - one conflict discussion with a colleague, and another one where the conversation deals with negative attitudes towards the use of AI technologies. 
 
 ## Project Structure
 
@@ -71,13 +72,15 @@ This project uses standard Unity packages, which are subject to Unity's respecti
 
 ## Deutsche Version
 
-# Kite
+# Gesprächstraining für Führungskräfte
 
 ## Über das Projekt
 
-KITE ist eine KI-unterstützte, gamifizierte Anwendung, die weiblichen Gründerinnen ermöglicht, diskriminierende Interaktionsmuster in unternehmerischen Kontexten zu erkunden und darauf zu reagieren. Das Projekt wird im Rahmen des Projekts KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II) entwickelt.
+Each novel deals with another conversation partner. Until now, there are two conversations - one conflict discussion with a colleague, and another one where the conversation deals with negative attitudes towards the use of AI technologies. 
 
-Dieses Repository enthält das Unity-Projekt, eine Sammlung von Visual Novels. Jede Novel behandelt ein eigenes Thema, wie die Beziehung zu den Eltern, den Umgang mit der Presse oder die Beantragung eines Kredits.
+Dies ist eine KI-unterstützte, gamifizierte Anwendung, die es Führungskräften ermöglicht, Gesprächskompetenz in verschiedenen Kontexten aufzubauen. Das Projekt wird aufbauend auf das Projekt KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II) entwickelt.
+
+Dieses Repository enthält das Unity-Projekt, eine Sammlung von Visual Novels. Jede Novel behandelt ein eigenes Thema. Bisher gibt es zwei Gespräche – ein Konfliktgespräch mit einem Kollegen und ein weiteres Gespräch, in dem es darum geht, wie man Kolleg*innen mit einer ablehnenden Haltung gegenüber der Nutzung von KI-Tools begegnen kann.
 
 ## Projektstruktur
 
