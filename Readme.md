@@ -1,9 +1,9 @@
-# Neue Rollen 
+# R-KISO: Reflexion eigener Biases 
 
 
 ## About the Project
 
-Neue Rollen is an AI-supported, gamified application that enables skilled workers in the social sector to explore common expectations to diverse family members. The project is developed based on the project KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
+This is an AI-supported, gamified application that enables skilled workers in the social sector to explore common expectations to diverse family members. The project is developed based on the project KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
 
 This repository contains the Unity project, a collection of visual novels. Each novel deals with the dialogue with one member of a fictional family – there's the mother, the father, one son and one daughter. 
 
@@ -71,11 +71,11 @@ This project uses standard Unity packages, which are subject to Unity's respecti
 
 ## Deutsche Version
 
-# Neue Rollen
+# R-KISO: Reflexion eigener Biases 
 
 ## Über das Projekt
 
-Neue Rollen ist eine KI-unterstützte, gamifizierte Anwendung, die es Fachkräften im Sozialwesen ermöglicht, traditionelle Erwartungen an verschiedene Familienmitglieder zu erkunden. Das Projekt wird entwickelt aufbauend auf das Projekts KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
+Dies ist eine KI-unterstützte, gamifizierte Anwendung, die es Fachkräften im Sozialwesen ermöglicht, traditionelle Erwartungen an verschiedene Familienmitglieder zu erkunden. Das Projekt wird entwickelt aufbauend auf das Projekts KITE II [(BMBFSFJ 2023–2025)](https://www.hs-heilbronn.de/de/kite-II).
 
 Dieses Repository enthält das Unity-Projekt, eine Sammlung von Visual Novels. Jede Novel behandelt ein Gespräch – als Vorgespräch vor einem anstehenden Hilfeplangespräch im Jugendamt. Es gibt vier verschiedene Gesprächspartner*innen: die Mutter, den Vater, den Sohn und die Tochter.
 
