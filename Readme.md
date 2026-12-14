@@ -1,4 +1,4 @@
-# Gesprächstraining für Führungskräfte
+# Führung im Dialog
 
 
 ## About the Project
@@ -72,7 +72,7 @@ This project uses standard Unity packages, which are subject to Unity's respecti
 
 ## Deutsche Version
 
-# Gesprächstraining für Führungskräfte
+# Führung im Dialog 
 
 ## Über das Projekt
 
